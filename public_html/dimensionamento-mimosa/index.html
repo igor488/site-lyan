@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR" style="background-color: #212529;">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="format-detection" content="telephone=yes">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <title>Bombas Rowa</title>
+
+</head>
+<body style="background-color: #212529;">
+
+    <div id="overlay">
+        <div>
+            <div class="overlay-logo"><img src="img/logos/logo-bombas-rowa-branco.svg"></div>
+            <div class="overlay-msg"></div>
+            <button id="overlay-btn-tentar-novamente" class="btn">Tentar novamente</button>
+        </div>
+    </div>
+
+    <section id="other-overlays">
+
+        <div id="overlay-nome">
+            <div>
+                <img id="btn-close-overlay-nome" src="img/icones/close.png">
+                <div class="overlay-nome-logo"><img src="img/logos/logo-bombas-rowa-branco.svg"></div>
+                <div class="overlay-nome-body">
+                    <div>
+                        <div class="form-group" tabindex='-1'>
+                            <label for="input-nome">Seu nome</label>
+                            <input id="input-nome" class="form-control" type="text" maxlength="75">
+                        </div>
+                        <div class="form-group">
+                            <label for="input-email">Seu e-mail</label>
+                            <input id="input-email" class="form-control" type="text" maxlength="75">
+                        </div>
+                        <button id="btn-entrar" class="btn">Entrar</button>
+                        <button id="btn-entrar-sem-nome" class="btn">Entrar sem nome e e-mail</button>
+                    </div>
+                    <div id="info-politica-login">
+                        <a href="https://www.bombasrowa.com.br/politica-de-privacidade/?utm_source=dimensionamento_rowa_casa_mimosa" target="_blank">Política de privacidade</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="modal" class="modal carousel-fade">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <div class="modal-title text-center font-weight-bold"></div>
+                    </div>
+                    <div class="modal-body text-center"></div>
+                    <div class="modal-alert">
+                        <div class="alert alert-danger mx-2 text-center"></div>
+                    </div>
+                    <div class="modal-spinner">
+                        <div class="spinner-border spinner-border-sm mb-1 mr-2"></div>
+                        <div>Aguarde...</div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-danger" data-dismiss="modal">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <header>
+        <div id="logo">
+            <img src="img/logos/logo-bombas-rowa-branco.svg">
+        </div>
+        <div id="go-back">
+            <img src="img/icones/voltar.png">
+        </div>
+    </header>
+
+    <main>
+
+        <div id="home">
+
+            <div id="saudacao">
+                Olá,&nbsp;<span></span><img id="edit-name" src="img/icones/edit-black.png">
+            </div>
+
+            <div class="msg-bar">Escolha uma das opções abaixo</div>
+            
+            <div class="home-icon btn-dimensionamento btn-home-icon">
+                <img src="img/icones/dimensionamento-black.png">Dimensionamento
+            </div>
+            
+            <div class="home-icon btn-produtos btn-home-icon">
+                <img src="img/icones/produtos-black.png">Produtos
+            </div>
+
+            <div class="home-icon btn-contato btn-home-icon">
+                <img src="img/icones/contato-black.png">Contato
+            </div>
+
+            <a href="https://www.bombasrowa.com.br/catalogo-online/?utm_source=dimensionamento_rowa_casa_mimosa" class="home-icon btn-catalogo btn-home-hidden" target="_blank">
+                <img src="img/icones/catalogo-black.png">Catálogo online
+            </a>
+
+            <a href="https://www.bombasrowa.com.br/?utm_source=dimensionamento_rowa_casa_mimosa" class="home-icon btn-site btn-home-hidden" target="_blank">
+                <img src="img/icones/site-black.png">Visite nosso site
+            </a>
+
+            <div id="info-politica">
+                <a href="https://www.bombasrowa.com.br/politica-de-privacidade/?utm_source=dimensionamento_rowa_casa_mimosa" target="_blank">Política de privacidade</a>
+            </div>
+
+        </div>
+
+        <div id="produtos">
+            <div class="title"></div>
+            <div id="produtos-body" class="item-body"></div>
+        </div>
+
+        <div id="dimensionamento">
+            <div class="title">Dimensionamento</div>
+            <div id="dimensionamento-body" class="item-body">
+
+                <div id="db-version" class="text-center">
+                    <span></span> - <a id="link-update-db" href="#atualizar">atualizar</a>
+                </div>
+
+                <hr>
+
+                <div class="dim-uso">
+                    <h4>Uso</h4>
+                    <div>
+                        <input name="uso" type="radio" id="uso-residencial" checked>
+                        <label for="uso-residencial">Uso residencial/casa</label>
+                    </div>
+                    <div>
+                        <input name="uso" type="radio" id="uso-corporativo">
+                        <label for="uso-corporativo">Uso corporativo/empresa</label>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="dim-itens-geral">
+                    <div class="dim-itens">
+                        <h4>Consumo</h4>
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_banheiro_lavabo" value="1" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Banheiro com lavatório (lavabo)<br><span>Vazão de 300 L/h</span></div>
+                        </div>
+    
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_banheiro_chuveiro" value="0" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Banheiro (com chuveiro)<br><span>Vazão de 900 L/h</span></div>
+                        </div>
+    
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_banheiro_ducha_panelao" value="0" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Banheiro com ducha panelão<br><span>Vazão de 2.000 L/h</span></div>
+                        </div>
+    
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_torneira_cozinha" value="0" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Torneira de cozinha<br><span>Vazão de 300 L/h</span></div>
+                        </div>
+    
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_maquina_lava_louca" value="0" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Máquina de Lavar Louça<br><span>Vazão de 300 L/h</span></div>
+                        </div>
+    
+                        <div class="dim-linha">
+                            <input type="tel" pattern="[0-9]*" id="qtd_maquina_lavar_roupa" value="0" class="form-control" min=0 max="100" maxlength="3">
+                            <div class="dim-descr">Máquina de Lavar Roupa<br><span>Vazão de 300 L/h</span></div>
+                        </div>
+                        <div id="alert-dim" class="alert alert-danger mt-3"></div>
+                        <div>
+                            <button id="btn-dim-calcular" class="btn">Calcular</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="dim-resultado">
+                    <div class="dim-res-titulo">Resultado</div>
+                    <div class="dim-res-msg">Os produtos que mais atendem à vazão total fornecida são:</div>
+                    <div class="dim-res-msg-superior"></div>
+                    <div class="dim-result">
+                        <div class="card card-resultado text-center py-2 pressao-media">
+                            <div class="titulo">Pressão Média</div>
+                            <div class="produtos"></div>
+                        </div>
+                        <div class="card card-resultado text-center py-2 pressao-alta">
+                            <div class="titulo">Pressão Alta</div>
+                            <div class="produtos"></div>
+                        </div>
+                        <div class="card card-resultado text-center py-2 pressao-muito-alta">
+                            <div class="titulo">Pressão Muito Alta</div>
+                            <div class="produtos"></div>
+                        </div>
+                    </div>
+                    <div class="dim-result-obs">
+                        <ul>
+                            <li>Para tubulações antigas recomendamos a linha SFL.</li>
+                            <li>Para a linha a SFL todos os pontos de consumo devem estar 35 cm abaixo da caixa de água.</li>
+                            <li>Caso a válvula de descarga esteja interligada com a tubulação pressurizada, utilize um equipamento Max Press 30E com tanque de 24L ou superior, mantendo assim o conforto.</li>
+                            <li>Para sistemas de aquecimento com aquecedor de passagem a Gás, é recomendável os equipamentos da linha SFL.</li>
+                            <li>Para sistemas solares de alta pressão, recomendamos os equipamentos da linha Press.</li>
+                        </ul>
+                    </div>
+                    <div class="dim-result-btns">
+                        <!-- <button id="rowa-contato-dim" class="btn btn-success">Quero que a Rowa entre em contato comigo!</button> -->
+                        <a href="https://api.whatsapp.com/send?phone=5511940242400&text=Contato%20dimensionamento%20Rowa" target="_blank" class="btn btn-success">Quero entrar em contato com a Casa Mimosa</a>
+                        <button id="rowa-envio-dim" class="btn btn-warning mt-3">Enviar dimensionamento para meu e-mail</button>
+                    </div>
+                </div>
+                    
+            </div>
+        </div>
+
+        <div id="contato">
+            <div class="title">Contato</div>
+            <div id="contato-body" class="item-body">
+
+                <div class="text-center">
+
+                    <p><strong>CONTATO ROWA DO BRASIL</strong></p>
+    
+                    <p><b>Sac:</b> <a href="tel:08000001650" target="_blank">0800-000-1650</a></p>
+                    <p><b>Telefone:</b> <a href="tel:1136489294" target="_blank">(11) 3648-9294</a></p>
+                    <p><b>WhatsApp:</b> <a href="https://api.whatsapp.com/send?phone=5511915888067&text=Contato%20dimensionamento%20Rowa%20Casa%20Mimosa" target="_blank">(11) 91588-8067</a></p>
+                    <p><b>E-mail:</b> <a href="mailto:sac@bombasrowa.com.br" target="_blank">sac@bombasrowa.com.br</a></p>
+                    <p><b>Site:</b> <a href="https://www.bombasrowa.com.br/?utm_source=dimensionamento_rowa_casa_mimosa" target="_blank">www.bombasrowa.com.br</a></p>
+                    
+                    <hr class="mt-4 mb-4">
+
+                    <p><strong>CONTATO PARA COMPRA CASA MIMOSA</strong></p>
+    
+                    <p><b>Telefone:</b> <a href="tel:1127825500" target="_blank">(11) 2782-5500</a></p>
+                    <p><b>E-mail:</b> <a href="mailto:vendas@casamimosa.com.br" target="_blank">vendas@casamimosa.com.br</a></p>
+                    <p><b>Endereço:</b><br>Avenida Dezenove de Janeiro, 391 a 421<br>Vila Carrão, São Paulo - SP</p>
+                    <p><b>WhatsApp:</b> <a href="https://api.whatsapp.com/send?phone=5511940242400&text=Contato%20dimensionamento%20Rowa" target="_blank">(11) 94024-2400</a></p>
+
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <nav>
+        <div>
+            <button class="btn btn-home d-none">
+                <img src="img/icones/home.png">
+                <div>Home</div>
+            </button>
+            <button class="btn btn-dimensionamento">
+                <img src="img/icones/dimensionamento.png">
+                <div>Dimensionamento</div>
+            </button>
+            <button class="btn btn-produtos d-none">
+                <img src="img/icones/produtos.png">
+                <div>Produtos</div>
+            </button>
+            <button class="btn btn-contato">
+                <img src="img/icones/contato.png">
+                <div>Contato</div>
+            </button>
+            <button class="btn btn-fechar">
+                <img src="img/icones/close.png">
+                <div>Fechar</div>
+            </button>
+        </div>
+    </nav>
+
+    <script src="js/jquery-3.6.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <script src="js/utils.js?v=1.1"></script>
+    <script src="js/areas/home.js?v=1.1"></script>
+    <script src="js/areas/produtos.js?v=1.1"></script>
+    <script src="js/areas/dimensionamento.js?v=1.2"></script>
+    <script src="js/areas/contato.js?v=1.1"></script>
+    <script src="js/ui.js?v=1.1"></script>
+    <script src="js/load.js?v=1.1"></script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src=https://www.googletagmanager.com/gtag/js?id=G-F271X3L994></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-F271X3L994');
+    </script>
+    
+</body>
+</html>

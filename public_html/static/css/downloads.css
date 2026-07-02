@@ -1,0 +1,58 @@
+div.card-header{
+    color: #b4161b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+a.btn-download,
+a.btn-download:hover{
+    background-color: #dc3545;
+    color: #fff;
+}
+
+a.btn-download img{
+    width: 16px;
+    margin: -3px 6px 0 0;
+}
+
+div.card-header img {
+    width: 18px;
+    margin: -4px 5px 0 -4px;
+}
+
+div.produto-descontinuado,
+div.formato-arquivo,
+div.tamanho-arquivo{
+    text-align: center;
+    font-size: 14px;
+    color: #999;
+    font-style: italic;
+}
+
+div.produto-descontinuado{
+    font-style: normal !important;
+    color: #b4161b;
+}
+
+div.link-produto{
+    text-align: center;
+}
+
+div.lista-downloads{
+    height: 0;
+    overflow: hidden;
+}
+
+.titulo-downloads{
+    cursor: pointer;
+    padding-left: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #c0c0c0;
+}
+
+.titulo-downloads .num-arquivos{
+    color: #888;
+    font-size: 16px;
+    margin-left: 3px;
+    margin-top: 3px;
+}

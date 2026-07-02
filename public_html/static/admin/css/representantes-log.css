@@ -1,0 +1,9 @@
+table th,
+table tr td:nth-child(3) {
+    white-space: nowrap;
+}
+
+table tr td {
+    font-size: 14px;
+    padding: 2px 5px;
+}

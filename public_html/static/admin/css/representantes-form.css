@@ -1,0 +1,26 @@
+div.card, div.alert{
+    width: 780px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+.btn-group{
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+img.delete-contato{
+    margin-top: 25px;
+    margin-left: -4px;
+}
+
+img.delete-contato{
+    cursor: pointer;
+}

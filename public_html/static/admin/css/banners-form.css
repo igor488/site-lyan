@@ -1,0 +1,20 @@
+div.card, div.alert{
+    width: 780px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+div.banner-preview img{
+    position: relative !important;
+    top: 0 !important;
+    left: 0 !important;
+    margin: 0 0 15px 0;
+    width: 100%;
+}

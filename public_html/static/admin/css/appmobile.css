@@ -1,0 +1,20 @@
+.btn-atualizar{
+    text-align: center;
+}
+
+.alert{
+    display: none;
+}
+
+div.card h5 {
+    font-weight: bold;
+    margin: 0;
+}
+
+.card a.btn{
+    color: #fff;
+}
+
+.card{
+    min-width: 450px;
+}

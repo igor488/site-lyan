@@ -1,0 +1,29 @@
+img.edit{
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+img.preview,
+img.delete{
+    cursor: pointer;
+}
+
+div.div-btn-novo{
+    position: absolute;
+    margin-top: -5px;
+    z-index: 100;
+}
+
+div#modal-preview-banner .modal-dialog{
+    max-width: 1000px;
+}
+
+div#modal-preview-banner .img-preview img{
+    position: relative;
+    max-width: 100%;
+}
+
+div#modalDelete .alert,
+div#modalDelete .spinner{
+    display: none;
+}

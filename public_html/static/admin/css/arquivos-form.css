@@ -1,0 +1,21 @@
+div.card, div.alert{
+    width: 780px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+select[disabled]{
+    cursor: not-allowed;
+}
+
+div#div-input-video,
+div.div-agrupamento{
+    display: none;
+}

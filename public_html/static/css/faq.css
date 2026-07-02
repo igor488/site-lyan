@@ -1,0 +1,33 @@
+.faq-list-title{
+    border-bottom: 1px solid #c0c0c0;
+    cursor: pointer;
+}
+
+.faq-list-text{
+    display: none;
+    border-left: 1px solid #b4161b;
+    margin-left: 5px;
+    margin-bottom: 10px;
+}
+
+.faq-title{
+    font-size: 1.3rem;
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.clique-aqui{
+    color: #888;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+a.btn {
+    color: #fff;
+    margin: 5px;
+    background-color: #ed1c24;
+}
+
+a.btn:hover{
+    color: #fff;
+}

@@ -1,0 +1,16 @@
+img.edit{
+    cursor: pointer;
+}
+
+#modal-edit-texto .alert,
+#modal-edit-texto .spinner{
+    display: none;
+}
+
+#modal-edit-texto .modal-dialog{
+    max-width: 650px;
+}
+
+.modal-html{
+    max-width: 900px !important;
+}

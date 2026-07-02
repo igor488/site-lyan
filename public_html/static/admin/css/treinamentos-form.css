@@ -1,0 +1,25 @@
+body{
+    position:relative;
+}
+div.card, div.alert{
+    width: 780px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+input[readonly]{
+    background-color: #fff !important;
+}
+
+ul.produtos-relacionados li img{
+    cursor: pointer;
+    margin-left: 5px;
+    margin-top: -3px;
+}

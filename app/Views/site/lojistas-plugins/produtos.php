@@ -1,0 +1,1 @@
+Plugin lojistas Produtos ROWA

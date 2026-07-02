@@ -1,0 +1,71 @@
+div.card-treinamento .card-header{
+    color: #b4161b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+div.card-treinamento .card-header img{
+    width: 18px;
+    margin: -4px 5px 0 -4px;
+}
+
+div.card-treinamento .card-body{
+    font-size: 14px;
+    color: #444;
+}
+
+div.card-treinamento .data,
+div.card-treinamento .horario{
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+div.card-treinamento .duracao{
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+div.card-treinamento button{
+    background-color: #ed1c24;
+    color: #fff;
+}
+
+div.card-treinamento button:hover{
+    color: #fff;
+}
+
+div.treinamentos #video{
+    display: none;
+}
+
+div.treinamentos #video iframe{
+    width: 100%;
+    height: 380px;
+}
+
+div#rowa-inscricao-form{
+    display: none;
+}
+
+div.alert,
+div.spinner-border{
+    display: none;
+}
+
+div.destaque-treinamento .card{
+    box-shadow: 0 0 5px 0px rgba(237,28,36,0.5);
+}
+
+div.card-treinamento .produtos-relacionados{
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+div.card-treinamento .produtos-relacionados a{
+    font-weight: normal;
+}
+
+div.card-treinamento .produtos-relacionados ul{
+    padding: 5px 0 0 30px;
+    margin-bottom: 0;
+}

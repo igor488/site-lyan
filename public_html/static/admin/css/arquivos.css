@@ -1,0 +1,19 @@
+img.edit{
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+img.delete{
+    cursor: pointer;
+}
+
+div.div-btn-novo{
+    position: absolute;
+    margin-top: -5px;
+    z-index: 100;
+}
+
+div#modalDelete .alert,
+div#modalDelete .spinner{
+    display: none;
+}

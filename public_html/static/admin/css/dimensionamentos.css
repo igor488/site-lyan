@@ -1,0 +1,47 @@
+img.infos-dim {
+    cursor: pointer;
+}
+
+img.delete{
+    cursor: pointer;
+}
+
+div#modalDelete .alert,
+div#modalDelete .spinner{
+    display: none;
+}
+
+div#modal-infos .modal-dialog {
+    max-width: 800px !important;
+}
+
+div#modal-infos table tr {
+    border: 1px solid #777;
+}
+
+div#modal-infos table td {
+    border: 1px solid #c0c0c0;
+}
+
+div#modal-infos #spinner {
+    display: none;
+}
+
+.dim-infos tr td {
+    padding: 6px;
+}
+
+.dim-infos tr td:nth-child(1) {
+    font-weight: bold;
+    text-align: right;
+}
+
+div.div-btn-export a {
+    color: #fff;
+}
+
+div.div-btn-export {
+    position: absolute;
+    margin-top: -5px;
+    z-index: 100;
+}

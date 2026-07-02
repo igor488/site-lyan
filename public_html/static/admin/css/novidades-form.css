@@ -1,0 +1,22 @@
+div.card, div.alert{
+    width: 980px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+input[readonly]{
+    /* background-color: #fff !important; */
+}
+
+img.img-form{
+    margin-top: 15px;
+    width: 55px;
+    height: 55px;
+}

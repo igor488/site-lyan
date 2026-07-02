@@ -1,0 +1,12 @@
+img.delete{
+    cursor: pointer;
+}
+
+table.dataTable tr td{
+    font-size: 14px !important;
+}
+
+div#modalDelete .alert,
+div#modalDelete .spinner{
+    display: none;
+}

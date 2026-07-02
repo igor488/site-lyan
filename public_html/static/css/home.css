@@ -1,0 +1,59 @@
+#carousel a.carousel-control-prev,
+#carousel a.carousel-control-next{
+    width: 8%;
+}
+
+#carousel .carousel-control-prev-icon,
+#carousel .carousel-control-next-icon{
+    width: 45px;
+    height: 60px;
+}
+
+#carousel .carousel-control-prev-icon{
+    background-image : url('../images/arrow-left.svg');
+}
+
+#carousel .carousel-control-next-icon{
+    background-image : url('../images/arrow-right.svg');
+}
+
+div.cards-areas a:active,
+div.cards-areas a{
+    color: #000;
+}
+
+div.areas img{
+    box-shadow: 0 0 5px 0px rgba(0,0,0,0.15);
+}
+
+div.novidades .card-header{
+    color: #b4161b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+div.novidades .card-body{
+    border-top: 1px solid rgba(0,0,0,.125);
+}
+
+#ra-verified-seal #ra-widget-verified{
+    margin: 0 auto !important;
+}
+
+.home-list-whatsapp a {
+    display: block;
+    margin: 4px 0;
+}
+
+.home-list-whatsapp a::before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    margin: 0 4px -3px -2px;
+    background: url('../images/icons/whatsapp-color.png');
+}
+
+.frase-boleto p{
+    margin-bottom: -10px;
+}

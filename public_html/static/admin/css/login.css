@@ -1,0 +1,45 @@
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: normal;
+    src: url("../../fonts/TitilliumWeb-Regular.woff") format("woff"),
+         url("../../fonts/TitilliumWeb-Regular.woff2") format("woff2"),
+         url("../../fonts/TitilliumWeb-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Titillium Web";
+    font-weight: bold;
+    src: url("../../fonts/TitilliumWeb-Bold.woff") format("woff"),
+         url("../../fonts/TitilliumWeb-Bold.woff2") format("woff2"),
+         url("../../fonts/TitilliumWeb-Bold.ttf") format("truetype");
+}
+
+html, body{
+    height: 100%;
+    font-family: "Titillium Web", Verdana, sans-serif;
+    background-color: #eee;
+}
+
+img.logo{
+    width: 200px;
+    margin-bottom: 20px;
+}
+    
+div.container{
+    height: 100%;
+    align-content: center;
+}
+
+div.card{
+    margin-top: auto;
+    margin-bottom: auto;
+    width: 400px;
+    background-color: rgba(255,255,255,1) !important;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px 5px rgba(0,0,0,0.07);
+}
+
+div#alert{
+    display: none;
+}

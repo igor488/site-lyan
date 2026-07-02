@@ -1,0 +1,9 @@
+div.banner img{
+    width: 100%;
+}
+
+div.getbim a.btn{
+    color: #fff;
+    margin: 5px;
+    background-color: #ed1c24;
+}

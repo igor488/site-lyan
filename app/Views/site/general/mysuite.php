@@ -1,0 +1,3 @@
+<script type="text/javascript">
+    window.$mysuite||function(t,e){var c=$mysuite=function(t){c._.push(t)},s=c.s=t.createElement(e),a=t.getElementsByTagName(e)[0];c.set=function(t){c.set._.push(t)},c._=[],c.set._=[],s.async=!0,s.setAttribute("charset","utf-8"),s.src="https://servidorseguro.mysuite2.com.br/client/cf/?h=720ef17dbb6b8860d0df97a5bdc5f4ae&sl=rwa",c.t=+new Date,s.type="text/javascript",a.parentNode.insertBefore(s,a)}(document,"script");
+</script>

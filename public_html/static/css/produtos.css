@@ -1,0 +1,110 @@
+a.btn{
+    color: #fff;
+    margin: 5px;
+    background-color: #ed1c24;
+}
+
+a.btn:hover{
+    color: #fff;
+}
+
+div.lista-produtos a.linha{
+    color: #000;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 12px 0;
+    border-radius: 10px;
+}
+
+div.lista-produtos a.linha:hover{
+    background-color: #eee;
+}
+
+div.linha-nome{
+    font-weight: bolder;
+}
+
+div.qtd-produtos{
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+}
+
+div.produto-descricao{
+
+}
+
+div.produto-descricao table{
+    margin: 5px auto;
+}
+
+div.produto-descricao table tr td:nth-child(1){
+    text-align: right;
+    font-weight: bold;
+}
+
+div.produto-descricao table tr td{
+    border-bottom: 1px solid #999;
+    padding: 5px 10px 5px 20px;
+}
+
+div.produto-descricao table tr:last-child td{
+    border-bottom: none;
+}
+
+img#img-produto{
+    width: 100%;
+    box-shadow: 0 0 5px 0px rgba(0,0,0,0.1);
+}
+
+img#img-produto,
+img.miniaturas{
+    box-shadow: 0 0 5px 0px rgba(0,0,0,0.1);
+}
+
+div.img-produto .miniaturas{
+    text-align: center;
+}
+
+div.img-produto .miniaturas img{
+    cursor: pointer;
+    width: 110px;
+    margin: 5px 10px;
+}
+
+div.download{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+div.download img{
+    margin: -4px 7px 0 0;
+}
+
+div.tamanho-arquivo{
+    display: inline-block;
+    font-size: 14px;
+    color: #999;
+    font-style: italic;
+    margin-left: 5px;
+}
+
+div.video iframe{
+    width: 100%;
+    height: 350px;
+}
+
+div.pro-descontinuado{
+    color: #b4161b;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+img.img-casa-3d {
+    width: 100%;
+    max-width: 750px;
+}
+
+.btn-getbim {
+    background-color: #03314a !important;
+}

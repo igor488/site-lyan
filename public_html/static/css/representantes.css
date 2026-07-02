@@ -1,0 +1,165 @@
+#map {
+    min-height: 380px;
+    width: 100%;
+    box-shadow: 0 0 5px 0px rgba(0, 0, 0, 0.15);
+}
+
+div.representantes a.btn {
+    color: #fff;
+    margin: 5px;
+    background-color: #ed1c24;
+}
+
+div.card-representante .item-endereco {
+    cursor: pointer;
+}
+
+div.card-representante .cidade {
+    font-weight: bold;
+}
+
+div.card-representante .card-header {
+    color: #b4161b;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+div.card-representante .card-footer {
+    font-size: 15px;
+}
+
+div.card-representante .card-footer>div {
+    margin: 5px 0;
+}
+
+.item-telefone:before,
+.item-celular:before,
+.item-whatsapp:before,
+.item-e-mail:before,
+.item-endereco:before {
+    content: '';
+    width: 16px;
+    height: 16px;
+    display: inline-block;
+    margin: 0 4px -3px -2px;
+}
+
+.item-telefone:before {
+    background: url('../images/icons/telefone.png');
+}
+
+.item-celular:before {
+    background: url('../images/icons/celular.png');
+}
+
+.item-whatsapp:before {
+    background: url('../images/icons/whatsapp.png');
+}
+
+.item-e-mail:before {
+    background: url('../images/icons/arroba.png');
+}
+
+.item-endereco:before {
+    background: url('../images/icons/map.png');
+}
+
+div#filtro h3 {
+    color: #aaa;
+}
+
+div.tip {}
+
+div.tip>div {
+    text-align: center;
+}
+
+div.tip .nome {
+    font-weight: bold;
+}
+
+div.entre-em-contato-assistencia,
+div.entre-em-contato-vendedor {
+    display: none;
+}
+
+div#busca-cep h3 {
+    color: #aaa;
+}
+
+div#busca-cep input {
+    max-width: 250px;
+    text-align: center;
+}
+
+div#busca-cep button#btn-buscar-cep {
+    color: #fff;
+    margin: 0 5px 0 15px;
+    background-color: #ed1c24;
+}
+
+div#busca-cep button#btn-buscar-cep img {
+    width: 16px;
+    margin: -4px 7px 0 0;
+}
+
+#alert-busca-cep {
+    display: none;
+    max-width: 400px;
+}
+
+body.modal-open .modal {
+    display: flex !important;
+    height: 100%;
+}
+
+body.modal-open .modal .modal-dialog {
+    margin: auto;
+}
+
+#modal-contatos div.modal-dialog {
+    width: 100%;
+    max-width: 400px;
+}
+
+#modal-contatos .modal-contatos-form-msg {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+#modal-contatos label {
+    margin-left: 2px;
+    margin-bottom: 2px;
+    font-size: 14px;
+}
+
+#modal-contatos .iti {
+    width: 100%;
+}
+
+#modal-contatos .iti__country-list {
+    font-size: 12px !important;
+}
+
+#modal-contatos .form-group {
+    margin-bottom: 8px !important;
+}
+
+#modal-contatos .modal-contatos-infos .nome {
+    margin-bottom: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#modal-contatos .modal-contatos-infos .modal-contatos-infos-contatos-txt {
+    margin-top: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#modal-contatos .politica-de-privacidade {
+    font-size: 14px;
+}

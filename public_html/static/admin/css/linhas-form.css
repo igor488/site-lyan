@@ -1,0 +1,18 @@
+.linhas-card-form, .alert{
+    width: 780px;
+}
+
+.alert{
+    display: none;
+}
+
+.btn-group{
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+
+img.img-form{
+    margin-top: 0;
+    width: 75px;
+    height: 75px;
+}

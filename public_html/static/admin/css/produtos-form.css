@@ -1,0 +1,92 @@
+div.card, div.alert{
+    width: 780px;
+}
+
+div.card h5{
+    font-weight: bold;
+    margin: 0;
+}
+
+div.alert{
+    display: none;
+}
+
+ul.produtos-relacionados li img{
+    cursor: pointer;
+    margin-left: 5px;
+    margin-top: -3px;
+}
+
+img.img-principal{
+    margin: 0;
+    max-width: 110px;
+}
+
+div.input-new-file{
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+div.input-new-file img{
+    cursor: pointer;
+    margin-top: 12px;
+    margin-left: -3px;
+}
+
+div.itens-cadastrados-imagens img,
+div.itens-cadastrados-arquivos img{
+    cursor: pointer;
+}
+
+div.img-overlay{
+    display: inline-block;
+    background-color: brown;
+}
+
+div.img-overlay img.excluir,
+div.img-overlay img:hover{
+    outline: 2px solid rgba(255, 0, 0, 1) !important;
+    opacity: 0.5;
+}
+
+div.itens-cadastrados-arquivos table tr.excluir td{
+    color: #ff0000;
+    background-color: rgba(255, 0, 0, .2) !important;
+}
+
+table th,
+table td{
+    padding: 3px 3px;
+}
+
+table thead th:nth-child(1),
+table tr td:nth-child(1){
+    width: 125px;
+}
+
+table thead th:nth-child(2),
+table tr td:nth-child(2){
+    width: 80px;
+}
+
+table thead th:nth-child(n+4),
+table tr td:nth-child(n+4){
+    text-align: center;
+    width: 100px;
+}
+
+div.note-editor table{
+    margin: 5px auto;
+    min-width: 450px;
+}
+
+div.note-editor table tr td:nth-child(1){
+    text-align: right;
+    font-weight: bold;
+}
+
+div.note-editor table tr td{
+    border: 1px solid #999;
+    padding: 5px 10px 5px 20px;
+    min-width: 180px;
+}

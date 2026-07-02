@@ -1,0 +1,9 @@
+ul.pagination li,
+ul.pagination a,
+ul.pagination a:visited{
+    color: #000;
+}
+
+img.info-log{
+    cursor: pointer;
+}

@@ -1,0 +1,23 @@
+div.os-list-title{
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+div.os-list{
+    display: flex;
+    justify-content: center;
+}
+
+div.os-list > div{
+    margin: 0 15px;
+}
+
+table tr td{
+    font-size: 14px;
+}
+
+table tr td:nth-child(5){
+    font-size: 11px;
+    max-width: 500px;
+}

@@ -1,0 +1,28 @@
+img.edit{
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+img.preview,
+img.delete{
+    cursor: pointer;
+}
+
+div.div-btn-novo{
+    position: absolute;
+    margin-top: -5px;
+    z-index: 100;
+}
+
+div#modalDelete .alert,
+div#modalDelete .spinner{
+    display: none;
+}
+
+table.dataTable tr td{
+    font-size: 14px !important;
+}
+
+table.dataTable tr td:nth-child(2){
+    font-weight: bold;
+}
