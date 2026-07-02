@@ -1,0 +1,133 @@
+.treinamentos {
+  background: #f5f5f5;
+}
+
+.treinamentos-header {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.treinamentos-header h1 {
+  font-size: 72px;
+  font-weight: 300;
+  color: #333;
+}
+
+.filtro-area {
+  background: #e9e9e9;
+  padding: 30px 20px;
+}
+
+.filtro-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.filtro-icon {
+  font-size: 60px;
+  color: #666;
+}
+
+.filtro-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filtro-box label {
+  font-size: 14px;
+  color: #333;
+}
+
+.filtro-box select {
+  width: 280px;
+  height: 50px;
+  border: 1px solid #999;
+  background: white;
+  padding: 0 15px;
+  font-size: 16px;
+}
+
+.cards-container {
+  max-width: 1350px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 25px;
+}
+
+.card-treinamento {
+  background: white;
+  border: 1px solid #cfcfcf;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-top {
+  padding: 35px 30px;
+  border-bottom: 1px solid #d6d6d6;
+}
+
+.card-top h3 {
+  color: #9f0d00;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.card-content {
+  padding: 30px;
+  min-height: 180px;
+}
+
+.card-content p {
+  color: #444;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+.card-footer {
+  border-top: 1px solid #d6d6d6;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.card-footer button {
+  background: #ff1d1d;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-footer button:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+  .treinamentos-header h1 {
+    font-size: 48px;
+  }
+
+  .filtro-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+
+  .filtro-box select {
+    width: 100%;
+  }
+}

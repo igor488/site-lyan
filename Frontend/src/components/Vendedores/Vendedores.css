@@ -1,0 +1,153 @@
+.vendedores-page {
+  width: 100%;
+  background: #fff;
+}
+
+.containerV {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.containerV h1 {
+  font-size: 64px;
+  font-weight: 300;
+  margin: 80px 0 40px;
+}
+
+.intro {
+  max-width: 800px;
+  margin-bottom: 50px;
+}
+
+.intro p {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.portal-btn {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  text-decoration: none;
+  color: white;
+  background: #ff1f1f;
+  margin: 50px auto;
+  font-weight: 700;
+}
+
+.portal-btn span {
+  background: black;
+  padding: 18px 25px;
+}
+
+.portal-btn {
+  padding-right: 30px;
+}
+
+h2 {
+  font-size: 52px;
+  font-weight: 300;
+  margin-bottom: 50px;
+}
+
+.filtro-section {
+  background: #f3f3f3;
+  padding: 40px 0;
+}
+
+.filtro-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.icone-filtro {
+  font-size: 50px;
+}
+
+.campo-filtro {
+  display: flex;
+  flex-direction: column;
+}
+
+.campo-filtro label {
+  margin-bottom: 8px;
+}
+
+.campo-filtro select {
+  width: 300px;
+  height: 50px;
+  padding: 0 15px;
+  font-size: 16px;
+}
+
+.lista-vendedores {
+  padding: 40px 0;
+}
+
+.card-vendedor {
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  background: #fff;
+  /* max-width: 800px; */
+}
+
+.topo-card {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+}
+
+.localizacao {
+  background: #7f7f7f;
+  color: #fff;
+  padding: 20px 30px;
+}
+
+.localizacao small {
+  display: block;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.empresa {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  color: #a00000;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.info-cardV {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 35px 30px;
+  min-height: 100px;
+  background: white;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 42px;
+  }
+
+  h2 {
+    font-size: 34px;
+  }
+
+  .topo-card,
+  .info-card {
+    grid-template-columns: 1fr;
+  }
+
+  .campo-filtro select {
+    width: 100%;
+  }
+
+  .filtro-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

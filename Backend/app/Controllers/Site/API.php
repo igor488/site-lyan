@@ -12,6 +12,8 @@ class API extends BaseController {
 
     public function __construct() {
 
+		$this->_setCorsHeaders();
+
 		$request = \Config\Services::request();
 
 		$authHeader = $request->getHeader('Authorization');
@@ -40,6 +42,38 @@ class API extends BaseController {
 					'message' => 'Página não encontrada'
 				]);
     }
+
+	public function options($path = null){
+		$this->_setCorsHeaders();
+		return $this->response->setStatusCode(200)->setJSON([
+			'status' => true,
+			'message' => 'OK'
+		]);
+	}
+
+	private function _setCorsHeaders(){
+		$request = \Config\Services::request();
+		$origin = trim($request->getHeaderLine('Origin'));
+		$allowedOrigins = [
+			'http://localhost:5173',
+			'http://localhost:5174',
+			'http://127.0.0.1:5173',
+			'http://127.0.0.1:5174',
+			'http://localhost:3000',
+			'http://127.0.0.1:3000',
+		];
+
+		if($origin !== '' && (in_array($origin, $allowedOrigins, true) || preg_match('/^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/', $origin))){
+			$this->response->setHeader('Access-Control-Allow-Origin', $origin);
+		} else {
+			$this->response->setHeader('Access-Control-Allow-Origin', '*');
+		}
+
+		$this->response->setHeader('Access-Control-Allow-Methods', 'GET, OPTIONS');
+		$this->response->setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type, X-Requested-With');
+		$this->response->setHeader('Access-Control-Max-Age', '600');
+		$this->response->setHeader('Vary', 'Origin');
+	}
 
 	private function _erroAuth(){
 		return $this->response->setStatusCode(403)->setJSON([

@@ -141,6 +141,9 @@ $routes->get('/downloads/(arquivos|produtos)/(:num)/(:any)', 'Site\Downloads::Do
 //Ok!
 
 //API
+$routes->options('/api/v1/(:any)', 'Site\API::options');
+$routes->options('/api/v1/(:any)/(:any)', 'Site\API::options');
+$routes->options('/api/v1/(:any)/(:any)/(:any)', 'Site\API::options');
 $routes->get('/api/v1/health', 'Site\API::health');
 $routes->get('/api/v1/home', 'Site\API::home');
 $routes->get('/api/v1/linhas', 'Site\API::linhas');
