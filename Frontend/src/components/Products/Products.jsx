@@ -14,7 +14,7 @@ export default function Products() {
     async function loadProducts() {
       try {
         setLoading(true);
-        const data = await getHomeProducts();
+        const data = await getHomeProducts(); 
         if (active) setProducts(data);
       } catch (err) {
         if (active) setError('Não foi possível carregar os produtos.');
